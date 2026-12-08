@@ -214,4 +214,4 @@ Consultez les logs de l'intégration depuis l'interface Gladys (ou
 `docker logs` sur l'hôte) avec `LOG_LEVEL=debug` pour le détail complet de
 chaque requête envoyée à EcoFlow, quelle que soit la méthode.
 
-EcoFlow et son logo sont des marques de EcoFlow Technology Inc. Cette intégration est non officielle, sans lien avec EcoFlow Technology Inc. ni approuvée par EcoFlow Technology Inc.
+EcoFlow et son logo sont des marques d'EcoFlow Technology Inc. Cette intégration est non officielle, sans lien avec EcoFlow Technology Inc. ni approuvée par EcoFlow Technology Inc.
