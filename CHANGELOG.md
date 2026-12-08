@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.3.5] - 2026-12-08
+
 ### Fixed
 
 - French trademark notice: elision ("d'") before the owner's name
@@ -41,7 +43,8 @@ the notes of the version's GitHub Release.
 The releases before this file was started are described by their GitHub
 Releases.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ecoflow/compare/v0.3.4...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ecoflow/compare/v0.3.5...HEAD
+[0.3.5]: https://github.com/LM1LC3N7/gladys-ecoflow/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/LM1LC3N7/gladys-ecoflow/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/LM1LC3N7/gladys-ecoflow/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/LM1LC3N7/gladys-ecoflow/compare/v0.3.1...v0.3.2
