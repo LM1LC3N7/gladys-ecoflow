@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for EcoFlow in the documentation
+
 ## [0.3.3] - 2026-12-03
 
 ### Security

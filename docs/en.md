@@ -191,3 +191,5 @@ Honest status, so it's clear what "it works" actually rests on:
 Check the integration logs from the Gladys UI (or `docker logs` on the host)
 with `LOG_LEVEL=debug` for the full detail of every request made to EcoFlow,
 through either method.
+
+EcoFlow and its logo are trademarks of EcoFlow Technology Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by EcoFlow Technology Inc.

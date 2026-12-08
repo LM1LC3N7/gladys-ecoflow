@@ -235,3 +235,5 @@ remaining-time field. Run the **Diagnostics** action and open an issue for anyth
 ## License
 
 Apache-2.0
+
+EcoFlow and its logo are trademarks of EcoFlow Technology Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by EcoFlow Technology Inc.
